@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" role="img" aria-label="Stacked note pages">
+  <rect x="36" y="30" width="132" height="96" rx="8" fill="#ffffff" stroke="#2f4f4f" stroke-width="4"/>
+  <rect x="58" y="48" width="132" height="96" rx="8" fill="#f5f7f1" stroke="#2f4f4f" stroke-width="4"/>
+  <path d="M86 70h72M86 88h62M86 106h86" stroke="#2f4f4f" stroke-width="7" stroke-linecap="round"/>
+  <path d="M173 42l18 18h-18z" fill="#d6a13d" stroke="#2f4f4f" stroke-width="4" stroke-linejoin="round"/>
+</svg>
